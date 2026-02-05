@@ -1,0 +1,222 @@
+<<<<<<< HEAD
+📌 YouTube Content Monetization Modeler
+
+🎯 Project Overview
+The YouTube Content Monetization Modeler is an end-to-end Machine Learning project that predicts YouTube Ad Revenue (USD) based on video performance metrics.
+It also includes a Streamlit web application for real-time predictions and analytics.
+
+This project demonstrates:
+Data preprocessing
+Feature engineering
+Regression model comarison
+Model deployment
+Interactive analytics dashboard
+
+🧠 Problem Statement
+YouTube creators often struggle to estimate how much revenue a video can generate before publishing.
+
+Goal:
+Build a machine learning model that predicts Ad Revenue (USD) using historical YouTube video data.
+
+📂 Dataset Description
+Target Variable
+ad_revenue_usd
+
+Numerical Features
+views
+likes
+comments
+watch_time_minutes
+video_length_minutes
+subscribers
+
+Categorical Features
+category
+device
+country
+
+🔄 Data Preprocessing
+Removed irrelevant columns (video_id, date)
+
+Handled missing values:
+Numerical → Mean
+Categorical → "Missing"
+
+Encoded categorical variables:
+One-Hot Encoding (low cardinality)
+Label Encoding (high cardinality)
+Normalized numerical features using StandardScaler
+
+🏗️ Feature Engineering
+Automatic detection of numerical and categorical columns
+Feature scaling to improve model convergence
+Ensured consistent preprocessing for both training and prediction
+
+🤖 Model Training
+Train-test split: 80% training / 20% testing
+
+Models compared:
+Linear Regression
+Decision Tree Regressor
+Random Forest Regressor
+SGD Regressor
+Support Vector Regressor (SVR)
+
+📊 Model Evaluation
+Evaluation metrics used:
+MAE (Mean Absolute Error)
+RMSE (Root Mean Squared Error)
+R² Score
+
+Final Model Selected:
+✔ Linear Regression (Best balance of accuracy, simplicity, and speed)
+
+🚀 Model Deployment
+Trained model saved using joblib
+Scaler and label encoders saved for reuse
+Cleaned dataset exported for analytics
+
+🌐 Streamlit Web Application
+The Streamlit app contains three pages:
+
+🏠 Home
+Project overview
+Sample cleaned dataset
+
+🔮 Predict Revenue
+User inputs video details
+Predicts ad revenue in USD
+
+📈 Analytics
+Revenue distribution
+Views vs Revenue
+Correlation heatmap
+
+🛠️ Tech Stack
+Python
+Pandas, NumPy
+Matplotlib, Seaborn
+Scikit-learn
+Streamlit
+Joblib
+
+📌 How to Run the Project
+pip install -r requirements.txt
+streamlit run app.py
+
+📈 Future Improvements
+Add XGBoost / LightGBM
+Time-series trend analysis
+Country-wise CPM modeling
+=======
+📌 YouTube Content Monetization Modeler
+
+🎯 Project Overview
+The YouTube Content Monetization Modeler is an end-to-end Machine Learning project that predicts YouTube Ad Revenue (USD) based on video performance metrics.
+It also includes a Streamlit web application for real-time predictions and analytics.
+
+This project demonstrates:
+Data preprocessing
+Feature engineering
+Regression model comarison
+Model deployment
+Interactive analytics dashboard
+
+🧠 Problem Statement
+YouTube creators often struggle to estimate how much revenue a video can generate before publishing.
+
+Goal:
+Build a machine learning model that predicts Ad Revenue (USD) using historical YouTube video data.
+
+📂 Dataset Description
+Target Variable
+ad_revenue_usd
+
+Numerical Features
+views
+likes
+comments
+watch_time_minutes
+video_length_minutes
+subscribers
+
+Categorical Features
+category
+device
+country
+
+🔄 Data Preprocessing
+Removed irrelevant columns (video_id, date)
+
+Handled missing values:
+Numerical → Mean
+Categorical → "Missing"
+
+Encoded categorical variables:
+One-Hot Encoding (low cardinality)
+Label Encoding (high cardinality)
+Normalized numerical features using StandardScaler
+
+🏗️ Feature Engineering
+Automatic detection of numerical and categorical columns
+Feature scaling to improve model convergence
+Ensured consistent preprocessing for both training and prediction
+
+🤖 Model Training
+Train-test split: 80% training / 20% testing
+
+Models compared:
+Linear Regression
+Decision Tree Regressor
+Random Forest Regressor
+SGD Regressor
+Support Vector Regressor (SVR)
+
+📊 Model Evaluation
+Evaluation metrics used:
+MAE (Mean Absolute Error)
+RMSE (Root Mean Squared Error)
+R² Score
+
+Final Model Selected:
+✔ Linear Regression (Best balance of accuracy, simplicity, and speed)
+
+🚀 Model Deployment
+Trained model saved using joblib
+Scaler and label encoders saved for reuse
+Cleaned dataset exported for analytics
+
+🌐 Streamlit Web Application
+The Streamlit app contains three pages:
+
+🏠 Home
+Project overview
+Sample cleaned dataset
+
+🔮 Predict Revenue
+User inputs video details
+Predicts ad revenue in USD
+
+📈 Analytics
+Revenue distribution
+Views vs Revenue
+Correlation heatmap
+
+🛠️ Tech Stack
+Python
+Pandas, NumPy
+Matplotlib, Seaborn
+Scikit-learn
+Streamlit
+Joblib
+
+📌 How to Run the Project
+pip install -r requirements.txt
+streamlit run app.py
+
+📈 Future Improvements
+Add XGBoost / LightGBM
+Time-series trend analysis
+Country-wise CPM modeling
+>>>>>>> e11c316c08fffe1f5bb9e35dbf03cebbfecf072c
+Cloud deployment (AWS / GCP)
